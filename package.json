@@ -5,7 +5,7 @@
   "description": "A personal, uncluttered home interface for Samsung The Frame.",
   "scripts": {
     "dev": "python3 scripts/preview.py",
-    "check": "npm run lint && python3 scripts/check.py && npm run check:device",
+    "check": "npm run lint && python3 scripts/check.py && npm run check:device && npm run check:webos",
     "package": "python3 scripts/package.py",
     "tv:info": "python3 scripts/tv.py info",
     "tv:install": "python3 scripts/tv.py install",
@@ -17,7 +17,9 @@
     "check:tools": "python3 -B scripts/test-tools.py",
     "lint": "eslint app",
     "check:device": "node --test scripts/test-device.mjs",
-    "check:performance": "node scripts/check-performance.mjs"
+    "check:performance": "node scripts/check-performance.mjs",
+    "package:webos": "python3 scripts/package-webos.py",
+    "check:webos": "node --test scripts/test-device-webos.mjs"
   },
   "devDependencies": {
     "eslint": "10.13.0",

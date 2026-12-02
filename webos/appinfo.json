@@ -1,0 +1,15 @@
+{
+  "id": "io.github.cleanframe.home",
+  "version": "0.7.0",
+  "vendor": "CleanFrame",
+  "type": "web",
+  "main": "index.html",
+  "title": "CleanFrame",
+  "icon": "icon-80.png",
+  "largeIcon": "icon-130.png",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true,
+  "requiredACG": [
+    "application.launcher"
+  ]
+}
